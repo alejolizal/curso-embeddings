@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Éxtasis (MDMA) - Infografía Estilo Roblox</title>
+<style>
+  @page { size: A4 portrait; margin: 10mm; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background: #0a0a1a;
+    color: #fff;
+    padding: 20px;
+  }
+  .page {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 0 auto 20px;
+    background: linear-gradient(180deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+    page-break-after: always;
+  }
+  .page:last-child { page-break-after: auto; }
+
+  /* HEADER */
+  .header-section {
+    background: linear-gradient(135deg, #00A2FF 0%, #0066CC 100%);
+    padding: 24px 20px;
+    text-align: center;
+    border-bottom: 4px solid #FFD700;
+  }
+  .warning-badge {
+    display: inline-block;
+    background: #ff3333;
+    color: #fff;
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+    border: 2px solid #fff;
+  }
+  .main-title {
+    font-size: 36px;
+    font-weight: 900;
+    margin: 0;
+    text-shadow: 2px 2px 0 #000;
+    letter-spacing: 2px;
+  }
+  .main-title .aka {
+    font-size: 20px;
+    color: #FFD700;
+    display: block;
+    margin-top: 2px;
+  }
+  .subtitle {
+    font-size: 12px;
+    color: #cceeff;
+    margin-top: 6px;
+    font-weight: 600;
+  }
+  .roblox-quote {
+    margin-top: 12px;
+    padding: 10px 16px;
+    background: rgba(0,0,0,0.3);
+    border-radius: 10px;
+    font-size: 11px;
+    font-style: italic;
+    color: #FFD700;
+    border-left: 3px solid #FFD700;
+  }
+
+  /* SECTIONS */
+  .section { padding: 18px 20px; }
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+  }
+  .block-icon { font-size: 18px; }
+  .section-header h2 {
+    font-size: 17px;
+    font-weight: 800;
+    margin: 0;
+    color: #fff;
+    text-shadow: 1px 1px 0 rgba(0,0,0,0.5);
+  }
+  .stats-sub {
+    font-size: 10px;
+    color: #aaa;
+    width: 100%;
+    margin-left: 26px;
+  }
+
+  /* CARDS */
+  .cards-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .info-card {
+    background: linear-gradient(135deg, rgba(0,162,255,0.15), rgba(0,102,204,0.1));
+    border: 2px solid #00A2FF;
+    border-radius: 10px;
+    padding: 12px 8px;
+    text-align: center;
+  }
+  .info-card.danger {
+    border-color: #ff4444;
+    background: linear-gradient(135deg, rgba(255,68,68,0.15), rgba(204,0,0,0.1));
+  }
+  .card-icon { font-size: 22px; margin-bottom: 6px; }
+  .card-title {
+    font-size: 11px;
+    font-weight: 800;
+    color: #FFD700;
+    margin-bottom: 4px;
+  }
+  .card-desc {
+    font-size: 9px;
+    color: #ccc;
+    line-height: 1.3;
+  }
+
+  /* ALERT */
+  .alert-box {
+    padding: 10px 12px;
+    border-radius: 10px;
+    font-size: 10px;
+    line-height: 1.4;
+    display: flex;
+    gap: 8px;
+    align-items: flex-start;
+    background: linear-gradient(135deg, rgba(255,68,68,0.2), rgba(180,0,0,0.15));
+    border: 2px solid #ff4444;
+  }
+  .alert-icon { font-size: 18px; flex-shrink: 0; }
+
+  /* STATS */
+  .stats-section {
+    background: linear-gradient(180deg, rgba(255,68,68,0.05), rgba(255,68,68,0.02));
+    border-top: 2px solid rgba(255,68,68,0.3);
+    border-bottom: 2px solid rgba(255,68,68,0.3);
+  }
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+  .stat-item {
+    background: rgba(0,0,0,0.3);
+    border-radius: 8px;
+    padding: 8px 10px;
+    border: 1px solid rgba(255,255,255,0.1);
+  }
+  .stat-label {
+    font-size: 10px;
+    font-weight: 700;
+    margin-bottom: 4px;
+    color: #fff;
+  }
+  .stat-bar {
+    height: 12px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 6px;
+    overflow: hidden;
+    margin-bottom: 3px;
+    border: 1px solid rgba(255,255,255,0.2);
+  }
+  .stat-fill { height: 100%; border-radius: 6px; }
+  .stat-value {
+    font-size: 10px;
+    font-weight: 800;
+    color: #ff6666;
+    margin-bottom: 2px;
+  }
+  .stat-desc {
+    font-size: 9px;
+    color: #aaa;
+  }
+
+  /* CONSECUENCIAS */
+  .consecuencias {
+    background: linear-gradient(180deg, rgba(255,0,0,0.05), rgba(100,0,0,0.05));
+  }
+  .mode-tag {
+    font-size: 9px;
+    background: #ff4444;
+    color: #fff;
+    padding: 2px 8px;
+    border-radius: 8px;
+    margin-left: 6px;
+  }
+  .consec-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+  .consec-card {
+    background: rgba(0,0,0,0.4);
+    border-radius: 10px;
+    padding: 12px;
+    border: 2px solid;
+  }
+  .consec-card.short { border-color: #ff8800; }
+  .consec-card.long { border-color: #ff0000; }
+  .consec-header {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+  }
+  .phase-icon { font-size: 20px; }
+  .consec-header h3 {
+    font-size: 12px;
+    font-weight: 800;
+    margin: 0;
+    color: #fff;
+  }
+  .phase-tag {
+    font-size: 9px;
+    background: rgba(255,255,255,0.15);
+    padding: 1px 6px;
+    border-radius: 6px;
+    color: #ccc;
+  }
+  .consec-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .consec-list li {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 0;
+    font-size: 10px;
+    color: #ddd;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+  }
+  .consec-list li:last-child { border-bottom: none; }
+  .dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+  .dot.red { background: #ff4444; }
+  .dot.darkred { background: #cc0000; }
+  .dot.skull { background: #ff0000; }
+  .consec-footer {
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    font-size: 9px;
+    color: #ff8888;
+    font-style: italic;
+  }
+  .consec-footer.irony {
+    color: #FFD700;
+    font-weight: 600;
+  }
+
+  /* PROTECCION */
+  .proteccion {
+    background: linear-gradient(180deg, rgba(0,255,100,0.05), rgba(0,200,80,0.02));
+    border-top: 2px solid rgba(0,255,100,0.3);
+  }
+  .shield-box {
+    background: linear-gradient(135deg, rgba(0,200,100,0.15), rgba(0,150,80,0.1));
+    border: 2px solid #00cc66;
+    border-radius: 12px;
+    padding: 14px;
+    margin-bottom: 14px;
+  }
+  .shield-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 8px;
+  }
+  .shield-item {
+    text-align: center;
+    padding: 6px;
+  }
+  .shield-icon { font-size: 22px; margin-bottom: 4px; }
+  .shield-title {
+    font-size: 9px;
+    font-weight: 800;
+    color: #00ff88;
+    margin-bottom: 2px;
+  }
+  .shield-desc {
+    font-size: 8px;
+    color: #ccc;
+    line-height: 1.2;
+  }
+  .commands-section h3 {
+    font-size: 13px;
+    font-weight: 800;
+    color: #FFD700;
+    text-align: center;
+    margin-bottom: 10px;
+    text-shadow: 1px 1px 0 #000;
+  }
+  .commands-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 6px;
+  }
+  .cmd-card {
+    background: rgba(0,0,0,0.3);
+    border-radius: 8px;
+    padding: 8px 10px;
+    border-left: 3px solid #ff4444;
+  }
+  .cmd-sit {
+    font-size: 9px;
+    color: #aaa;
+    margin-bottom: 2px;
+  }
+  .cmd-action {
+    font-size: 10px;
+    color: #fff;
+    font-weight: 700;
+  }
+
+  /* VICTORY */
+  .victory-section {
+    padding: 20px;
+    background: linear-gradient(180deg, rgba(255,215,0,0.1), rgba(255,165,0,0.05));
+    border-top: 3px solid #FFD700;
+  }
+  .victory-frame {
+    background: linear-gradient(135deg, rgba(0,0,0,0.5), rgba(30,20,0,0.6));
+    border: 3px solid #FFD700;
+    border-radius: 14px;
+    padding: 18px;
+    text-align: center;
+  }
+  .victory-stars {
+    font-size: 22px;
+    margin-bottom: 8px;
+  }
+  .victory-frame h2 {
+    font-size: 16px;
+    font-weight: 900;
+    color: #FFD700;
+    margin: 0 0 10px 0;
+    text-shadow: 1px 1px 0 #000;
+  }
+  .victory-quote {
+    font-size: 10px;
+    color: #ccc;
+    font-style: italic;
+    line-height: 1.5;
+    margin-bottom: 10px;
+  }
+  .victory-actions {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+  }
+  .action-pill {
+    background: linear-gradient(135deg, #00A2FF, #0066CC);
+    color: #fff;
+    padding: 5px 12px;
+    border-radius: 16px;
+    font-size: 10px;
+    font-weight: 800;
+    border: 2px solid #FFD700;
+  }
+  .victory-footer {
+    font-size: 9px;
+    color: #888;
+    line-height: 1.4;
+  }
+
+  /* FOOTER */
+  .footer-info {
+    padding: 12px 20px;
+    background: rgba(0,0,0,0.5);
+    border-top: 1px solid rgba(255,255,255,0.1);
+    text-align: center;
+  }
+  .footer-line {
+    font-size: 8px;
+    color: #666;
+    margin: 2px 0;
+  }
+
+  /* PRINT */
+  @media print {
+    body { background: #fff; padding: 0; }
+    .page {
+      box-shadow: none;
+      border-radius: 0;
+      margin: 0;
+      width: 100%;
+    }
+  }
+</style>
+<base target="_blank">
+</head>
+<body>
+
+<div class="page">
+  <!-- HEADER -->
+  <div class="header-section">
+    <div class="warning-badge">⚠️ DROGA ILEGAL</div>
+    <h1 class="main-title">ÉXTASIS <span class="aka">(MDMA)</span></h1>
+    <div class="subtitle">También conocida como: Molly · XTC · X · Pastillas del Amor</div>
+    <div class="roblox-quote">"En Roblox hay pociones que te dan poderes... pero en la vida real, esta 'poción' te quita vidas, no te las da."</div>
+  </div>
+
+  <!-- QUE ES -->
+  <div class="section que-es">
+    <div class="section-header">
+      <span class="block-icon blue">🟦</span>
+      <h2>¿QUÉ ES?</h2>
+    </div>
+    <div class="cards-row">
+      <div class="info-card">
+        <div class="card-icon">🧪</div>
+        <div class="card-title">SINTÉTICA</div>
+        <div class="card-desc">Fabricada en laboratorios clandestinos. No viene de la naturaleza.</div>
+      </div>
+      <div class="info-card">
+        <div class="card-icon">⚖️</div>
+        <div class="card-title">ILEGAL</div>
+        <div class="card-desc">Prohibida en casi todo el mundo. Consumirla es un delito.</div>
+      </div>
+      <div class="info-card">
+        <div class="card-icon">💊</div>
+        <div class="card-title">PASTILLAS</div>
+        <div class="card-desc">De colores con dibujitos. Parecen dulces, pero son veneno.</div>
+      </div>
+      <div class="info-card danger">
+        <div class="card-icon">🎭</div>
+        <div class="card-title">DOBLE EFECTO</div>
+        <div class="card-desc">Estimulante + Alucinógeno al mismo tiempo. ¡Combinación peligrosa!</div>
+      </div>
+    </div>
+    <div class="alert-box red">
+      <span class="alert-icon">🔴</span>
+      <strong>ALERTA ROJA:</strong> Muchas pastillas que se venden como éxtasis <strong>NO contienen MDMA real</strong>. Pueden tener metanfetamina, ketamina o cocaína. ¡Es como comprar un objeto en el mercado negro de Roblox y que te den algo inútil!
+    </div>
+  </div>
+
+  <!-- STATS -->
+  <div class="section stats-section">
+    <div class="section-header">
+      <span class="block-icon red">🟥</span>
+      <h2>¿CÓMO AFECTA AL ORGANISMO?</h2>
+      <span class="stats-sub">Tu cuerpo es un avatar de Roblox con estadísticas. El éxtasis las destruye:</span>
+    </div>
+    <div class="stats-grid">
+      <div class="stat-item">
+        <div class="stat-label">❤️ VIDA (Corazón)</div>
+        <div class="stat-bar"><div class="stat-fill" style="width: 80%; background: linear-gradient(90deg, #ff4444, #ff8800);"></div></div>
+        <div class="stat-value">-20% ⚠️</div>
+        <div class="stat-desc">Acelera los latidos, aumenta la presión arterial</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-label">🧠 ENERGÍA (Cerebro)</div>
+        <div class="stat-bar"><div class="stat-fill" style="width: 60%; background: linear-gradient(90deg, #ff4444, #ff0000);"></div></div>
+        <div class="stat-value">-40% 🔴</div>
+        <div class="stat-desc">Euforia falsa, luego depresión profunda</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-label">🌡️ TEMPERATURA</div>
+        <div class="stat-bar"><div class="stat-fill" style="width: 90%; background: linear-gradient(90deg, #ff8800, #ff0000);"></div></div>
+        <div class="stat-value">+90% ☠️</div>
+        <div class="stat-desc">¡Sobrecalentamiento peligroso! Puede causar la muerte</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-label">💧 HIDRATACIÓN</div>
+        <div class="stat-bar"><div class="stat-fill" style="width: 20%; background: linear-gradient(90deg, #4488ff, #2244aa);"></div></div>
+        <div class="stat-value">-80% 🔴</div>
+        <div class="stat-desc">Deshidratación extrema, daño en los riñones</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-label">🦷 MANDÍBULA</div>
+        <div class="stat-bar"><div class="stat-fill" style="width: 50%; background: linear-gradient(90deg, #ffaa00, #ff4400);"></div></div>
+        <div class="stat-value">-50% ⚠️</div>
+        <div class="stat-desc">Aprieta los dientes sin control (bruxismo)</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-label">👁️ VISIÓN</div>
+        <div class="stat-bar"><div class="stat-fill" style="width: 40%; background: linear-gradient(90deg, #ff6600, #ff0000);"></div></div>
+        <div class="stat-value">-60% 🔴</div>
+        <div class="stat-desc">Visión borrosa, dificultad para ver con claridad</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="page">
+  <!-- CONSECUENCIAS -->
+  <div class="section consecuencias">
+    <div class="section-header">
+      <span class="block-icon red">🟥</span>
+      <h2>CONSECUENCIAS <span class="mode-tag">MODO SUPERVIVENCIA</span></h2>
+    </div>
+    <div class="consec-grid">
+      <div class="consec-card short">
+        <div class="consec-header">
+          <span class="phase-icon">🚨</span>
+          <h3>FASE 1: EFECTOS INMEDIATOS</h3>
+          <span class="phase-tag">Efecto temporal</span>
+        </div>
+        <ul class="consec-list">
+          <li><span class="dot red"></span>😵 Confusión y mareos</li>
+          <li><span class="dot red"></span>😰 Ansiedad y paranoia</li>
+          <li><span class="dot red"></span>🥶 Escalofríos y sudoración excesiva</li>
+          <li><span class="dot red"></span>💥 Convulsiones</li>
+          <li><span class="dot red"></span>🧠 Inflamación cerebral</li>
+          <li><span class="dot skull"></span>☠️ <strong>SOBREDOSIS = FIN DEL JUEGO</strong></li>
+        </ul>
+        <div class="consec-footer">Puede causar la muerte por falla renal, hepática o cardíaca</div>
+      </div>
+      <div class="consec-card long">
+        <div class="consec-header">
+          <span class="phase-icon">💀</span>
+          <h3>FASE 2: DAÑO PERMANENTE</h3>
+          <span class="phase-tag">Pérdida de progreso</span>
+        </div>
+        <ul class="consec-list">
+          <li><span class="dot darkred"></span>🧠 <strong>Daño cerebral permanente</strong> en células de memoria</li>
+          <li><span class="dot darkred"></span>😔 Depresión profunda</li>
+          <li><span class="dot darkred"></span>😴 Problemas para dormir</li>
+          <li><span class="dot darkred"></span>📉 Dificultad para aprender y concentrarse</li>
+          <li><span class="dot darkred"></span>😤 Irritabilidad y agresividad</li>
+          <li><span class="dot darkred"></span>❤️‍🩹 Problemas cardíacos de por vida</li>
+        </ul>
+        <div class="consec-footer irony">"Es como usar un truco de 5 minutos que te borra TODO el progreso... para siempre."</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROTECCION -->
+  <div class="section proteccion">
+    <div class="section-header">
+      <span class="block-icon green">🟩</span>
+      <h2>MEDIDAS DE PROTECCIÓN</h2>
+      <span class="stats-sub">Tu escudo anti-éxtasis:</span>
+    </div>
+    <div class="shield-box">
+      <div class="shield-grid">
+        <div class="shield-item">
+          <div class="shield-icon">✅</div>
+          <div class="shield-title">INFORMACIÓN</div>
+          <div class="shield-desc">Informarte con fuentes confiables</div>
+        </div>
+        <div class="shield-item">
+          <div class="shield-icon">👥</div>
+          <div class="shield-title">AMIGOS SANOS</div>
+          <div class="shield-desc">Rodearte de personas que NO consuman</div>
+        </div>
+        <div class="shield-item">
+          <div class="shield-icon">💪</div>
+          <div class="shield-title">ESTADÍSTICAS ALTAS</div>
+          <div class="shield-desc">Practicar deportes y hobbies sanos</div>
+        </div>
+        <div class="shield-item">
+          <div class="shield-icon">🛡️</div>
+          <div class="shield-title">AYUDA DE ADULTOS</div>
+          <div class="shield-desc">Hablar con padres o adulto de confianza</div>
+        </div>
+        <div class="shield-item">
+          <div class="shield-icon">🚫</div>
+          <div class="shield-title">EVITAR ZONA DE RIESGO</div>
+          <div class="shield-desc">No ir a fiestas sin supervisión</div>
+        </div>
+      </div>
+    </div>
+    <div class="commands-section">
+      <h3>🎮 COMANDOS DE DEFENSA</h3>
+      <div class="commands-grid">
+        <div class="cmd-card">
+          <div class="cmd-sit">Te ofrecen una pastilla</div>
+          <div class="cmd-action">🚫 <strong>"NO, gracias"</strong> (firme y claro)</div>
+        </div>
+        <div class="cmd-card">
+          <div class="cmd-sit">Te dicen "es inofensiva"</div>
+          <div class="cmd-action">🚫 <strong>"No sé qué contiene, paso"</strong></div>
+        </div>
+        <div class="cmd-card">
+          <div class="cmd-sit">Te sientes presionado</div>
+          <div class="cmd-action">🚫 <strong>Sal del lugar</strong> (no hay vergüenza en cuidarte)</div>
+        </div>
+        <div class="cmd-card">
+          <div class="cmd-sit">Estás en una fiesta</div>
+          <div class="cmd-action">🚫 <strong>NUNCA mezcles con alcohol</strong></div>
+        </div>
+        <div class="cmd-card">
+          <div class="cmd-sit">Alguien insiste</div>
+          <div class="cmd-action">🚫 <strong>Llama a un adulto de confianza</strong></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- VICTORY -->
+  <div class="victory-section">
+    <div class="victory-frame">
+      <div class="victory-stars">⭐ ⭐ ⭐</div>
+      <h2>🏆 ¡MANTÉN TU BARRA DE VIDA AL 100%! 🏆</h2>
+      <div class="victory-quote">"Nadie piensa que se va a hacer adicto cuando empieza a tomar drogas, pero la adicción puede aparecer y de hecho aparece con frecuencia."</div>
+      <div class="victory-actions">
+        <span class="action-pill">🧠 INFORMATE</span>
+        <span class="action-pill">🛡️ PROTEGETE</span>
+        <span class="action-pill">💪 DI NO</span>
+      </div>
+      <div class="victory-footer">En Roblox, si un desconocido te ofrece un objeto raro, sabes que puede ser una trampa.<br>En la vida real es IGUAL.</div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer-info">
+    <div class="footer-line">📚 Fuente: Instituto Nacional sobre el Abuso de Drogas (NIDA) · Gobierno de Estados Unidos</div>
+    <div class="footer-line">🎓 Actividad: Ciencias Naturales 6° Básico · Objetivo de Aprendizaje 07</div>
+    <div class="footer-line">🎮 Diseño estilo Roblox para aprendizaje interactivo</div>
+  </div>
+</div>
+
+</body>
+</html>
